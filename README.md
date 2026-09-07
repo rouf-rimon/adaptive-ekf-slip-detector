@@ -1,3 +1,5 @@
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://adaptive-ekf-slip-detector.streamlit.app)
+
 # Adaptive Kinematic Slip Estimator & Dynamic Covariance EKF
 
 An adaptive state-estimation pipeline for Autonomous Mobile Robots (AMRs) encountering dynamic traction loss. Pairs differential-drive forward kinematics with 6-DoF inertial residuals, an advisory Random Forest slip classifier, and an adaptive Extended Kalman Filter that dynamically inflates odometry noise covariance during wheel spin.
